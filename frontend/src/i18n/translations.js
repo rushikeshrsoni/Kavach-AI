@@ -118,7 +118,7 @@ export const TRANSLATIONS = {
       analyzing: 'Analyzing...',
       genericScanError: 'Unable to complete scan. Please try again.',
       networkError:
-        'Unable to reach Kavach AI backend at http://127.0.0.1:8000. Start the FastAPI server and try again.',
+        'Unable to reach Kavach AI backend at https://kavach-ai-i4yy.onrender.com. Start the FastAPI server and try again.',
     },
     result: {
       regionLabel: 'Scan analysis result',
@@ -356,7 +356,7 @@ export const TRANSLATIONS = {
       analyzing: 'जांच जारी है...',
       genericScanError: 'जांच पूरी नहीं हो सकी। कृपया फिर प्रयास करें।',
       networkError:
-        'http://127.0.0.1:8000 पर Kavach AI बैकएंड से संपर्क नहीं हो सका। FastAPI सर्वर चालू करें और पुनः प्रयास करें।',
+        'https://kavach-ai-i4yy.onrender.com पर Kavach AI बैकएंड से संपर्क नहीं हो सका। FastAPI सर्वर चालू करें और पुनः प्रयास करें।',
     },
     result: {
       regionLabel: 'स्कैन विश्लेषण परिणाम',
@@ -595,7 +595,7 @@ export const TRANSLATIONS = {
       analyzing: 'तपासणी सुरू आहे...',
       genericScanError: 'तपासणी पूर्ण करता आली नाही. कृपया पुन्हा प्रयत्न करा.',
       networkError:
-        'http://127.0.0.1:8000 वरील Kavach AI बॅकएंडशी संपर्क होऊ शकला नाही. FastAPI सर्व्हर सुरू करा आणि पुन्हा प्रयत्न करा.',
+        'https://kavach-ai-i4yy.onrender.com वरील Kavach AI बॅकएंडशी संपर्क होऊ शकला नाही. FastAPI सर्व्हर सुरू करा आणि पुन्हा प्रयत्न करा.',
     },
     result: {
       regionLabel: 'स्कॅन विश्लेषण निकाल',

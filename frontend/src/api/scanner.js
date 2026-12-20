@@ -12,7 +12,7 @@ async function requestJson(path, options = {}) {
     });
   } catch {
     const err = new Error(
-      'Unable to reach Kavach AI backend at http://127.0.0.1:8000. Start the FastAPI server and try again.'
+      'Unable to reach Kavach AI backend at https://kavach-ai-i4yy.onrender.com. Start the FastAPI server and try again.'
     );
     err.isNetworkError = true;
     throw err;
